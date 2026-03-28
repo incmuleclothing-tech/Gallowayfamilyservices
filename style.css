@@ -166,12 +166,65 @@ img { max-width: 100%; }
 .footer-tagline { font-size: 0.88rem; color: rgba(255,255,255,0.55); margin-bottom: 18px; }
 .footer-copy { font-size: 0.8rem; color: rgba(255,255,255,0.35); }
 
+/* ========== EDUCATION SECTION ========== */
+.education { background: #fff; }
+
+.edu-block { display: grid; grid-template-columns: 1fr 380px; gap: 56px; align-items: start; margin-bottom: 72px; }
+.edu-text h3 { font-family: var(--font-display); font-size: 1.7rem; color: var(--gray-900); margin-bottom: 18px; }
+.edu-text p { color: var(--gray-500); font-size: 1rem; line-height: 1.8; margin-bottom: 16px; }
+.edu-text strong { color: var(--gray-900); font-weight: 600; }
+.edu-highlight { display: flex; gap: 14px; background: var(--blue-pale); border-left: 4px solid var(--blue); border-radius: 0 10px 10px 0; padding: 16px 20px; margin-top: 24px; }
+.edu-highlight-icon { font-size: 1.3rem; flex-shrink: 0; margin-top: 2px; }
+.edu-highlight span { font-size: 0.93rem; color: var(--gray-700); line-height: 1.7; }
+
+.edu-card-stack { display: flex; flex-direction: column; gap: 14px; }
+.edu-stat-card { display: flex; align-items: center; gap: 16px; background: var(--off-white); border: 1.5px solid var(--gray-100); border-radius: var(--radius); padding: 18px 20px; transition: box-shadow var(--transition); }
+.edu-stat-card:hover { box-shadow: var(--shadow); }
+.edu-stat-card.primerica { border-color: var(--blue-mid); background: var(--blue-pale); }
+.edu-stat-icon { font-size: 1.6rem; flex-shrink: 0; }
+.edu-stat-label { font-size: 0.75rem; color: var(--gray-500); font-weight: 500; text-transform: uppercase; letter-spacing: 0.07em; }
+.edu-stat-val { font-family: var(--font-display); font-size: 1.15rem; color: var(--gray-900); font-weight: 700; margin-top: 2px; }
+.edu-stat-sub { font-size: 0.72rem; color: var(--gray-500); margin-top: 2px; }
+
+.edu-why { margin-bottom: 72px; }
+.edu-why h3 { font-family: var(--font-display); font-size: 1.7rem; color: var(--gray-900); margin-bottom: 12px; }
+.edu-why-intro { font-size: 1rem; color: var(--gray-500); line-height: 1.75; margin-bottom: 36px; max-width: 680px; }
+.edu-why-intro strong { color: var(--gray-900); }
+.edu-reasons-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.edu-reason { background: var(--off-white); border-radius: var(--radius); padding: 28px; border: 1.5px solid var(--gray-100); transition: box-shadow var(--transition), transform var(--transition); }
+.edu-reason:hover { box-shadow: var(--shadow-lg); transform: translateY(-3px); }
+.edu-reason-num { font-family: var(--font-display); font-size: 2rem; color: var(--blue-light); font-weight: 700; line-height: 1; margin-bottom: 10px; }
+.edu-reason h4 { font-size: 1rem; font-weight: 600; color: var(--gray-900); margin-bottom: 10px; }
+.edu-reason p { font-size: 0.88rem; color: var(--gray-500); line-height: 1.75; }
+.edu-reason em { color: var(--blue); font-style: normal; font-weight: 600; }
+
+.primerica-banner { background: var(--navy); border-radius: 18px; padding: 44px 48px; display: grid; grid-template-columns: auto 1fr auto; gap: 40px; align-items: center; }
+.primerica-badge { display: inline-block; background: rgba(255,255,255,0.12); color: #93C5FD; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; padding: 5px 14px; border-radius: 99px; white-space: nowrap; align-self: flex-start; margin-top: 4px; }
+.primerica-content h3 { font-family: var(--font-display); font-size: 1.45rem; color: #fff; margin-bottom: 12px; }
+.primerica-content p { font-size: 0.9rem; color: rgba(255,255,255,0.7); line-height: 1.75; margin-bottom: 10px; }
+.primerica-content p:last-child { margin-bottom: 0; }
+.primerica-content strong { color: #fff; }
+.primerica-cta { display: flex; flex-direction: column; align-items: center; gap: 18px; flex-shrink: 0; }
+.price-callout { text-align: center; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15); border-radius: 14px; padding: 20px 28px; }
+.price-from { display: block; font-size: 0.75rem; color: rgba(255,255,255,0.6); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 4px; }
+.price-amount { display: block; font-family: var(--font-display); font-size: 3rem; color: #fff; font-weight: 700; line-height: 1; }
+.price-amount span { font-size: 1.1rem; color: rgba(255,255,255,0.7); }
+.price-note { display: block; font-size: 0.7rem; color: rgba(255,255,255,0.5); margin-top: 6px; max-width: 160px; line-height: 1.5; }
+
 /* ========== ANIMATIONS ========== */
 @keyframes fadeUp { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: translateY(0); } }
 @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
 
 /* ========== RESPONSIVE ========== */
 @media (max-width: 1024px) {
+  .edu-block { grid-template-columns: 1fr; gap: 32px; }
+  .edu-card-stack { flex-direction: row; flex-wrap: wrap; }
+  .edu-stat-card { flex: 1; min-width: 180px; }
+  .primerica-banner { grid-template-columns: 1fr; text-align: center; padding: 36px 28px; }
+  .primerica-badge { margin: 0 auto 16px; }
+  .primerica-cta { width: 100%; }
+  .price-callout { width: 100%; }
+  .price-note { max-width: 100%; }
   .why-grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 860px) {
@@ -183,6 +236,7 @@ img { max-width: 100%; }
   .hero-visual { display: none; }
   .services-grid, .team-grid, .contact-grid { grid-template-columns: 1fr; }
   .team-card { flex-direction: column; align-items: flex-start; }
+  .edu-reasons-grid { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 600px) {
   .nav-links { display: none; flex-direction: column; position: absolute; top: 70px; left: 0; right: 0; background: #fff; padding: 20px 24px; border-bottom: 1px solid var(--gray-100); box-shadow: var(--shadow); gap: 18px; }

@@ -29,7 +29,7 @@ const observer = new IntersectionObserver((entries) => {
 }, { threshold: 0.12 });
 
 document.querySelectorAll(
-  '.service-card, .team-card, .why-card, .contact-card'
+  '.service-card, .team-card, .why-card, .contact-card, .edu-reason, .edu-stat-card'
 ).forEach(el => {
   el.style.opacity = '0';
   el.style.transform = 'translateY(24px)';
